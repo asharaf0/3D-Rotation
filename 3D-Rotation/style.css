@@ -68,6 +68,8 @@ header .author img{
     bottom: 170px;
     z-index: 2;
     width: 500px;
+    /* Fixed height is required because children are absolutely positioned */
+    height: 560px;
     transition: 0.7s;
 }
 .product .soda{
